@@ -1,0 +1,171 @@
+{
+  "project_name": "Computer Software Consultancy",
+  "domain": "Creative Agency / Business / Software Consultancy",
+  "theme": "light",
+  "archetype": "Archetype 4 (Swiss & High-Contrast)",
+  "emotional_tone": "Authoritative, precise, modern, highly competent, objective.",
+  "typography": {
+    "fonts": {
+      "heading": "Outfit",
+      "body": "IBM Plex Sans",
+      "mono": "IBM Plex Mono"
+    },
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl tracking-tighter font-black uppercase leading-none",
+      "h2": "text-3xl sm:text-4xl tracking-tight font-bold leading-tight",
+      "h3": "text-xl sm:text-2xl font-bold tracking-tight",
+      "h4": "text-lg font-semibold",
+      "body": "text-base sm:text-lg leading-relaxed text-zinc-800",
+      "overline": "text-xs font-mono uppercase tracking-[0.2em] text-zinc-500",
+      "button": "text-sm font-bold uppercase tracking-wider"
+    },
+    "rules": [
+      "Headings must use tight letter spacing.",
+      "Never use Inter, Roboto, or generic sans-serif for headings.",
+      "Use massive scale contrast: pair large heavy text with tiny mono text.",
+      "Labels and overlines must be Uppercase + Tiny + Wide Spacing."
+    ]
+  },
+  "colors": {
+    "background": {
+      "primary": "#FFFFFF",
+      "secondary": "#F4F4F5",
+      "dark": "#09090B",
+      "glass": "bg-white/80 backdrop-blur-xl"
+    },
+    "text": {
+      "primary": "#0A0A0A",
+      "secondary": "#52525B",
+      "inverse": "#FFFFFF",
+      "accent": "#002FA7"
+    },
+    "brand": {
+      "primary": "#002FA7",
+      "secondary": "#171717",
+      "accent_red": "#FF2A2A",
+      "accent_yellow": "#FFD700"
+    },
+    "borders": {
+      "light": "#E5E7EB",
+      "dark": "#27272A",
+      "focus": "#002FA7"
+    },
+    "rules": [
+      "Strict monochrome base (white/greys/black) with Klein Blue (#002FA7) as the functional accent.",
+      "Color is Function Only. 95% of the UI should be monochrome.",
+      "Tinted greys rule: use Zinc (cool grey) over Neutral to keep it sharp."
+    ]
+  },
+  "layout_and_spacing": {
+    "grid_system": {
+      "services": "Grid Borders ('Technical' Look) with 1px solid borders, no shadows.",
+      "bento_grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 with gap-0 for pure technical borders or gap-8 for portfolio.",
+      "hero_grid": "Tetris grid, asymmetrical. grid-cols-1 md:grid-cols-12 gap-6."
+    },
+    "spacing": {
+      "section_padding": "py-24 md:py-32",
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "card_padding": "p-8 md:p-12"
+    },
+    "rules": [
+      "Generous spacing strategy: p-8, p-12, p-24.",
+      "Containers with borders must have internal padding.",
+      "Mobile-first responsive scaling.",
+      "Optical alignment over geometrical. Use pure sharp edges."
+    ]
+  },
+  "components": {
+    "header": {
+      "style": "Glassmorphism with hard bottom border. bg-white/80 backdrop-blur-xl border-b border-zinc-200.",
+      "navigation": "Visible links on desktop, uppercase mono or small bold text."
+    },
+    "hero": {
+      "layout": "Massive typography (text-6xl), asymmetrical grid. High contrast.",
+      "overlay": "If using image background, strictly bg-white/30 or bg-black/40 to preserve contrast."
+    },
+    "cards": {
+      "style": "Technical grid look. Flat backgrounds, 1px solid border (border-zinc-200), square corners (rounded-none).",
+      "hover": "Slight lift, border color darkens to #0A0A0A or #002FA7. No soft shadows."
+    },
+    "buttons": {
+      "primary": "bg-[#0A0A0A] text-white hover:bg-[#002FA7] rounded-none px-8 py-4 transition-colors",
+      "secondary": "border-2 border-[#0A0A0A] text-[#0A0A0A] hover:bg-[#0A0A0A] hover:text-white rounded-none px-8 py-4",
+      "accent": "bg-[#002FA7] text-white hover:bg-[#002FA7]/90 rounded-none px-8 py-4"
+    },
+    "forms": {
+      "inputs": "Shadcn based. rounded-none border-zinc-300 focus:border-[#002FA7] focus:ring-1 focus:ring-[#002FA7]",
+      "labels": "Uppercase mono, tracking-wider text-xs"
+    },
+    "footer": {
+      "style": "Massive space (py-32), Dark mode contrast (bg-zinc-950 text-white).",
+      "typography": "Include one massive element (e.g. 'LET\\'S TALK' at text-[10vw])."
+    }
+  },
+  "motion": {
+    "rules": [
+      "Crisp, fast, precise. 0.2s to 0.3s ease-in-out.",
+      "Staggered entrance for list items.",
+      "Hover states must change color abruptly or with very fast transition to signify 'Performance Pro / Swiss'."
+    ]
+  },
+  "media": {
+    "hero_abstract": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/f388c2a3-e64d-41fa-abd4-0bd4cd780a7e/images/cbd635961c55faf0cad6400c72eebf6a003e0ce0985d26a4faa087a6f98a15c6.png",
+      "description": "Minimalist, high-contrast abstract 3D geometric shapes, brutalist architectural feel.",
+      "usage": "Hero section background or primary visual on Home page."
+    },
+    "cloud_devops_abstract": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/f388c2a3-e64d-41fa-abd4-0bd4cd780a7e/images/ab473bc3bace2d69e2d71ae831a62e01915416b0846d49249e0247f0486217aa.png",
+      "description": "Abstract representation of cloud computing and devops.",
+      "usage": "Services section visual for Cloud/DevOps."
+    },
+    "team": [
+      {
+        "url": "https://images.unsplash.com/photo-1758873268663-5a362616b5a7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwdGVhbSUyMG9mZmljZXxlbnwwfHx8fDE3NzYxODAwNTJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Diverse colleagues standing together.",
+        "usage": "Team page, leadership or group shot."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758691736975-9f7f643d178e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwdGVhbSUyMG9mZmljZXxlbnwwfHx8fDE3NzYxODAwNTJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Diverse group of professionals standing together indoors.",
+        "usage": "About Us page visual."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758691737158-18ffa31c0a46?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwdGVhbSUyMG9mZmljZXxlbnwwfHx8fDE3NzYxODAwNTJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Three people working together on a laptop.",
+        "usage": "Services or Culture section."
+      }
+    ],
+    "portfolio": [
+      {
+        "url": "https://images.unsplash.com/photo-1686061592689-312bbfb5c055?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwzfHxkYXNoYm9hcmQlMjB1aSUyMG1vZGVybnxlbnwwfHx8fDE3NzYxODAwNTJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Computer screen with a bar chart on it.",
+        "usage": "Portfolio page - Data Analytics & AI project."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763718528755-4bca23f82ac3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmQlMjB1aSUyMG1vZGVybnxlbnwwfHx8fDE3NzYxODAwNTJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Employer dashboard showing application trends.",
+        "usage": "Portfolio page - Custom Software Development project."
+      }
+    ],
+    "rules": [
+      "All images must use sharp edges (rounded-none).",
+      "If text overlays images, use strict contrast overlays (e.g. bg-black/40)."
+    ]
+  },
+  "testing": {
+    "attributes": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case (e.g. data-testid='contact-submit-button')."
+  },
+  "instructions_to_main_agent": [
+    "You are building a high-end Software Consultancy Agency website using a 'Swiss Brutalism' aesthetic.",
+    "Do NOT use soft shadows, rounded corners (no `rounded-md`, `rounded-lg`, etc., stick to `rounded-none`), or gradient text.",
+    "Implement the pages with static data: Home, About, Services, Portfolio, Team, Contact.",
+    "Strictly follow the typography choices: Outfit for headings, IBM Plex Sans for body, IBM Plex Mono for overlines.",
+    "Make use of massive typography scales and tight tracking for headings.",
+    "Use Phosphor icons (sharp, technical look) for any UI icons. Run `yarn add @phosphor-icons/react`.",
+    "Build the forms using standard HTML structure stylized with Tailwind (Shadcn customized to 0px border radius).",
+    "Use framer-motion for simple crisp entrance animations if desired, but keep it lightweight.",
+    "Rely entirely on the `media` URLs provided above. DO NOT use placeholders like via.placeholder.com.",
+    "Ensure all interactive elements have data-testid attributes."
+  ]
+}
