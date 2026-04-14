@@ -31,7 +31,7 @@ export default function Home() {
   return (
     <div data-testid="home-page" className="pt-16">
       {/* Hero */}
-      <section className="relative min-h-[90vh] flex items-center border-b border-zinc-200">
+      <section data-testid="hero-section" className="relative min-h-[90vh] flex items-center border-b border-zinc-200">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 px-6 md:px-12 lg:px-24 py-24 md:py-32 w-full">
           <div className="md:col-span-7 flex flex-col justify-center">
             <motion.p

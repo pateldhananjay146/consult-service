@@ -16,7 +16,7 @@ const PROJECTS = [
     client: "NovaPay (Series B Fintech)",
     industry: "Fintech",
     year: "2023",
-    image: "https://images.unsplash.com/photo-1763718528755-4bca23f82ac3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmQlMjB1aSUyMG1vZGVybnxlbnwwfHx8fDE3NzYxODAwNTJ8MA&ixlib=rb-4.1.0&q=85",
+    image: "https://images.unsplash.com/photo-1720135885007-454165745e21?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxmaW50ZWNoJTIwcGF5bWVudCUyMGRhc2hib2FyZCUyMGRhcmslMjBVSXxlbnwwfHx8fDE3NzYxODA3Mzh8MA&ixlib=rb-4.1.0&q=85",
     challenge: "NovaPay needed to rebuild their monolithic payment engine to handle 10x transaction volume after securing Series B funding. The existing system had a 2-second average latency and couldn't support real-time fraud detection.",
     solution: "We re-architected the platform into event-driven microservices using Go and Kafka, deployed on Kubernetes. We implemented a real-time fraud scoring engine using ML models trained on 3 years of transaction data.",
     results: ["Latency reduced from 2s to 85ms", "99.99% uptime over 12 months", "Fraud detection accuracy improved by 340%", "$2.1M annual infrastructure cost savings"],
